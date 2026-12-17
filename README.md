@@ -163,6 +163,7 @@ Talon is a hands-free input system that enables you to write code, play games, a
 - [C-Loftus/talon-ai-tools](https://github.com/C-Loftus/talon-ai-tools) - Query LLMs and AI tools with voice commands.
 - [voqal/voqal](https://github.com/voqal/voqal) - Voice native AI agent for developers. *(Not Talon-specific)*
 - [Mark-Phillipson/QuickPrompts](https://github.com/Mark-Phillipson/QuickPrompts) - Helper for talon-ai-tools to store and browse prompts and apply to current selection.
+- [getLiveBridge/LiveBridge](https://github.com/getLiveBridge/LiveBridge) - Talk to an open Claude Code session by voice from the macOS menu bar. *(Not Talon-specific)*
 
 ## Noise Recognition
 
